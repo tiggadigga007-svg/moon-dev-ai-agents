@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathQuest - Learn Math the Fun Way</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">∑</span>
+                <span class="logo-text">MathQuest</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#topics">Topics</a></li>
+                <li><a href="#practice">Practice</a></li>
+                <li><a href="#progress">Progress</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="floating-math">π</div>
+            <div class="floating-math">∞</div>
+            <div class="floating-math">√</div>
+            <div class="floating-math">∫</div>
+            <div class="floating-math">Δ</div>
+            <div class="floating-math">θ</div>
+            <div class="floating-math">∑</div>
+            <div class="floating-math">±</div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Master Math with
+                <span class="gradient-text">Confidence</span>
+            </h1>
+            <p class="hero-subtitle">
+                Interactive lessons, practice problems, and personalized learning paths
+                to help you become a math champion
+            </p>
+            <div class="hero-buttons">
+                <a href="#topics" class="btn btn-primary">Start Learning</a>
+                <a href="#practice" class="btn btn-secondary">Try Practice Mode</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Topics</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Problems</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Possibilities</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="topics-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore Topics</h2>
+                <p class="section-subtitle">Choose your learning adventure</p>
+            </div>
+            <div class="topics-grid">
+                <!-- Arithmetic -->
+                <div class="topic-card" data-topic="arithmetic">
+                    <div class="topic-icon">
+                        <span>+−×÷</span>
+                    </div>
+                    <h3>Arithmetic</h3>
+                    <p>Master the fundamentals of addition, subtraction, multiplication, and division</p>
+                    <div class="topic-levels">
+                        <span class="level beginner">Beginner</span>
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('arithmetic')">Start Learning</button>
+                </div>
+
+                <!-- Algebra -->
+                <div class="topic-card" data-topic="algebra">
+                    <div class="topic-icon">
+                        <span>x²</span>
+                    </div>
+                    <h3>Algebra</h3>
+                    <p>Discover the power of variables, equations, and mathematical expressions</p>
+                    <div class="topic-levels">
+                        <span class="level beginner">Beginner</span>
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('algebra')">Start Learning</button>
+                </div>
+
+                <!-- Geometry -->
+                <div class="topic-card" data-topic="geometry">
+                    <div class="topic-icon">
+                        <span>△○□</span>
+                    </div>
+                    <h3>Geometry</h3>
+                    <p>Explore shapes, angles, areas, and the beauty of spatial mathematics</p>
+                    <div class="topic-levels">
+                        <span class="level beginner">Beginner</span>
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('geometry')">Start Learning</button>
+                </div>
+
+                <!-- Fractions -->
+                <div class="topic-card" data-topic="fractions">
+                    <div class="topic-icon">
+                        <span>½</span>
+                    </div>
+                    <h3>Fractions & Decimals</h3>
+                    <p>Understand parts of a whole, percentages, and decimal operations</p>
+                    <div class="topic-levels">
+                        <span class="level beginner">Beginner</span>
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('fractions')">Start Learning</button>
+                </div>
+
+                <!-- Statistics -->
+                <div class="topic-card" data-topic="statistics">
+                    <div class="topic-icon">
+                        <span>📊</span>
+                    </div>
+                    <h3>Statistics</h3>
+                    <p>Learn to analyze data, calculate averages, and understand probability</p>
+                    <div class="topic-levels">
+                        <span class="level beginner">Beginner</span>
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('statistics')">Start Learning</button>
+                </div>
+
+                <!-- Calculus -->
+                <div class="topic-card" data-topic="calculus">
+                    <div class="topic-icon">
+                        <span>∫</span>
+                    </div>
+                    <h3>Calculus</h3>
+                    <p>Dive into limits, derivatives, integrals, and the mathematics of change</p>
+                    <div class="topic-levels">
+                        <span class="level intermediate">Intermediate</span>
+                        <span class="level advanced">Advanced</span>
+                    </div>
+                    <button class="btn btn-topic" onclick="startTopic('calculus')">Start Learning</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Section -->
+    <section id="practice" class="practice-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Practice Mode</h2>
+                <p class="section-subtitle">Test your skills with interactive problems</p>
+            </div>
+
+            <div class="practice-container">
+                <div class="practice-settings">
+                    <div class="setting-group">
+                        <label>Topic</label>
+                        <select id="practice-topic">
+                            <option value="arithmetic">Arithmetic</option>
+                            <option value="algebra">Algebra</option>
+                            <option value="geometry">Geometry</option>
+                            <option value="fractions">Fractions</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label>Difficulty</label>
+                        <select id="practice-difficulty">
+                            <option value="easy">Easy</option>
+                            <option value="medium">Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="generateProblem()">New Problem</button>
+                </div>
+
+                <div class="problem-area">
+                    <div class="problem-display" id="problem-display">
+                        <div class="problem-text" id="problem-text">Click "New Problem" to start practicing!</div>
+                    </div>
+
+                    <div class="answer-area">
+                        <input type="text" id="answer-input" placeholder="Enter your answer" onkeypress="handleKeyPress(event)">
+                        <button class="btn btn-check" onclick="checkAnswer()">Check Answer</button>
+                    </div>
+
+                    <div class="feedback" id="feedback"></div>
+
+                    <div class="hint-section">
+                        <button class="btn btn-hint" onclick="showHint()">Show Hint</button>
+                        <div class="hint-text" id="hint-text"></div>
+                    </div>
+                </div>
+
+                <div class="practice-stats">
+                    <div class="stat-box">
+                        <span class="stat-value" id="correct-count">0</span>
+                        <span class="stat-name">Correct</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="total-count">0</span>
+                        <span class="stat-name">Total</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="streak-count">0</span>
+                        <span class="stat-name">Streak 🔥</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" id="accuracy">0%</span>
+                        <span class="stat-name">Accuracy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lesson Modal -->
+    <div class="modal" id="lesson-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="lesson-container" id="lesson-container">
+                <!-- Lesson content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Section -->
+    <section id="progress" class="progress-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Your Progress</h2>
+                <p class="section-subtitle">Track your learning journey</p>
+            </div>
+
+            <div class="progress-dashboard">
+                <div class="progress-overview">
+                    <div class="overview-card">
+                        <div class="overview-icon">📚</div>
+                        <div class="overview-info">
+                            <span class="overview-value" id="lessons-completed">0</span>
+                            <span class="overview-label">Lessons Completed</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="overview-icon">✅</div>
+                        <div class="overview-info">
+                            <span class="overview-value" id="problems-solved">0</span>
+                            <span class="overview-label">Problems Solved</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="overview-icon">⭐</div>
+                        <div class="overview-info">
+                            <span class="overview-value" id="total-points">0</span>
+                            <span class="overview-label">Total Points</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="overview-icon">🏆</div>
+                        <div class="overview-info">
+                            <span class="overview-value" id="achievements-earned">0</span>
+                            <span class="overview-label">Achievements</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-progress">
+                    <h3>Skills Progress</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Arithmetic</span>
+                                <span id="arithmetic-progress">0%</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar-fill" id="arithmetic-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Algebra</span>
+                                <span id="algebra-progress">0%</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar-fill" id="algebra-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Geometry</span>
+                                <span id="geometry-progress">0%</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar-fill" id="geometry-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Fractions</span>
+                                <span id="fractions-progress">0%</span>
+                            </div>
+                            <div class="bar-container">
+                                <div class="bar-fill" id="fractions-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievements-section">
+                    <h3>Achievements</h3>
+                    <div class="achievements-grid" id="achievements-grid">
+                        <div class="achievement locked" data-achievement="first-problem">
+                            <span class="achievement-icon">🎯</span>
+                            <span class="achievement-name">First Step</span>
+                            <span class="achievement-desc">Solve your first problem</span>
+                        </div>
+                        <div class="achievement locked" data-achievement="streak-5">
+                            <span class="achievement-icon">🔥</span>
+                            <span class="achievement-name">On Fire</span>
+                            <span class="achievement-desc">Get a 5 problem streak</span>
+                        </div>
+                        <div class="achievement locked" data-achievement="perfect-10">
+                            <span class="achievement-icon">💯</span>
+                            <span class="achievement-name">Perfect 10</span>
+                            <span class="achievement-desc">Get 10 correct in a row</span>
+                        </div>
+                        <div class="achievement locked" data-achievement="math-master">
+                            <span class="achievement-icon">🏆</span>
+                            <span class="achievement-name">Math Master</span>
+                            <span class="achievement-desc">Solve 100 problems</span>
+                        </div>
+                        <div class="achievement locked" data-achievement="speed-demon">
+                            <span class="achievement-icon">⚡</span>
+                            <span class="achievement-name">Speed Demon</span>
+                            <span class="achievement-desc">Solve 10 problems in 2 minutes</span>
+                        </div>
+                        <div class="achievement locked" data-achievement="explorer">
+                            <span class="achievement-icon">🧭</span>
+                            <span class="achievement-name">Explorer</span>
+                            <span class="achievement-desc">Try all topic categories</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Learning Resources</h2>
+                <p class="section-subtitle">Extra tools to boost your learning</p>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>Formula Sheet</h3>
+                    <p>Quick reference for all important math formulas</p>
+                    <button class="btn btn-resource" onclick="showFormulas()">View Formulas</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🧮</div>
+                    <h3>Calculator</h3>
+                    <p>Built-in scientific calculator for complex calculations</p>
+                    <button class="btn btn-resource" onclick="openCalculator()">Open Calculator</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">📝</div>
+                    <h3>Scratch Pad</h3>
+                    <p>Digital whiteboard for working out problems</p>
+                    <button class="btn btn-resource" onclick="openScratchpad()">Open Scratchpad</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎲</div>
+                    <h3>Math Games</h3>
+                    <p>Fun games to practice math skills</p>
+                    <button class="btn btn-resource" onclick="openGames()">Play Games</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formula Modal -->
+    <div class="modal" id="formula-modal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" onclick="closeFormulaModal()">&times;</button>
+            <h2>Math Formula Reference</h2>
+            <div class="formula-sections">
+                <div class="formula-category">
+                    <h3>Algebra</h3>
+                    <div class="formula-list">
+                        <div class="formula-item">
+                            <span class="formula">a² - b² = (a+b)(a-b)</span>
+                            <span class="formula-name">Difference of Squares</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">(a+b)² = a² + 2ab + b²</span>
+                            <span class="formula-name">Square of Sum</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">x = (-b ± √(b²-4ac)) / 2a</span>
+                            <span class="formula-name">Quadratic Formula</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="formula-category">
+                    <h3>Geometry</h3>
+                    <div class="formula-list">
+                        <div class="formula-item">
+                            <span class="formula">A = πr²</span>
+                            <span class="formula-name">Area of Circle</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">C = 2πr</span>
+                            <span class="formula-name">Circumference</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">a² + b² = c²</span>
+                            <span class="formula-name">Pythagorean Theorem</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">A = ½bh</span>
+                            <span class="formula-name">Area of Triangle</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="formula-category">
+                    <h3>Trigonometry</h3>
+                    <div class="formula-list">
+                        <div class="formula-item">
+                            <span class="formula">sin²θ + cos²θ = 1</span>
+                            <span class="formula-name">Pythagorean Identity</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula">tan θ = sin θ / cos θ</span>
+                            <span class="formula-name">Tangent Definition</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Calculator Modal -->
+    <div class="modal" id="calculator-modal">
+        <div class="modal-content modal-calculator">
+            <button class="modal-close" onclick="closeCalculatorModal()">&times;</button>
+            <h2>Scientific Calculator</h2>
+            <div class="calculator">
+                <input type="text" id="calc-display" class="calc-display" readonly>
+                <div class="calc-buttons">
+                    <button onclick="clearCalc()" class="calc-btn calc-clear">C</button>
+                    <button onclick="appendCalc('(')" class="calc-btn">(</button>
+                    <button onclick="appendCalc(')')" class="calc-btn">)</button>
+                    <button onclick="appendCalc('/')" class="calc-btn calc-op">÷</button>
+
+                    <button onclick="appendCalc('7')" class="calc-btn">7</button>
+                    <button onclick="appendCalc('8')" class="calc-btn">8</button>
+                    <button onclick="appendCalc('9')" class="calc-btn">9</button>
+                    <button onclick="appendCalc('*')" class="calc-btn calc-op">×</button>
+
+                    <button onclick="appendCalc('4')" class="calc-btn">4</button>
+                    <button onclick="appendCalc('5')" class="calc-btn">5</button>
+                    <button onclick="appendCalc('6')" class="calc-btn">6</button>
+                    <button onclick="appendCalc('-')" class="calc-btn calc-op">−</button>
+
+                    <button onclick="appendCalc('1')" class="calc-btn">1</button>
+                    <button onclick="appendCalc('2')" class="calc-btn">2</button>
+                    <button onclick="appendCalc('3')" class="calc-btn">3</button>
+                    <button onclick="appendCalc('+')" class="calc-btn calc-op">+</button>
+
+                    <button onclick="appendCalc('0')" class="calc-btn calc-zero">0</button>
+                    <button onclick="appendCalc('.')" class="calc-btn">.</button>
+                    <button onclick="calculateResult()" class="calc-btn calc-equals">=</button>
+                </div>
+                <div class="calc-scientific">
+                    <button onclick="appendCalc('Math.sqrt(')" class="calc-btn calc-sci">√</button>
+                    <button onclick="appendCalc('**2')" class="calc-btn calc-sci">x²</button>
+                    <button onclick="appendCalc('**')" class="calc-btn calc-sci">xʸ</button>
+                    <button onclick="appendCalc('Math.PI')" class="calc-btn calc-sci">π</button>
+                    <button onclick="appendCalc('Math.sin(')" class="calc-btn calc-sci">sin</button>
+                    <button onclick="appendCalc('Math.cos(')" class="calc-btn calc-sci">cos</button>
+                    <button onclick="appendCalc('Math.tan(')" class="calc-btn calc-sci">tan</button>
+                    <button onclick="appendCalc('Math.log10(')" class="calc-btn calc-sci">log</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scratchpad Modal -->
+    <div class="modal" id="scratchpad-modal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" onclick="closeScratchpadModal()">&times;</button>
+            <h2>Scratch Pad</h2>
+            <div class="scratchpad-container">
+                <div class="scratchpad-tools">
+                    <button onclick="clearScratchpad()" class="btn btn-secondary">Clear</button>
+                    <input type="color" id="pen-color" value="#6366f1">
+                    <input type="range" id="pen-size" min="1" max="20" value="3">
+                </div>
+                <canvas id="scratchpad-canvas" width="800" height="500"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Games Modal -->
+    <div class="modal" id="games-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeGamesModal()">&times;</button>
+            <h2>Math Games</h2>
+            <div class="games-container">
+                <div class="game-card" onclick="startSpeedMath()">
+                    <span class="game-icon">⚡</span>
+                    <h3>Speed Math</h3>
+                    <p>Answer as many problems as you can in 60 seconds!</p>
+                </div>
+                <div class="game-card" onclick="startNumberMemory()">
+                    <span class="game-icon">🧠</span>
+                    <h3>Number Memory</h3>
+                    <p>Memorize and recall increasingly long number sequences</p>
+                </div>
+                <div class="game-card" onclick="startMathPuzzle()">
+                    <span class="game-icon">🧩</span>
+                    <h3>Math Puzzle</h3>
+                    <p>Fill in the missing operators to solve equations</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Speed Math Game Modal -->
+    <div class="modal" id="speed-game-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSpeedGame()">&times;</button>
+            <h2>Speed Math Challenge</h2>
+            <div class="speed-game-container">
+                <div class="timer-display">
+                    <span id="game-timer">60</span>s
+                </div>
+                <div class="game-problem" id="game-problem">Press Start!</div>
+                <input type="text" id="game-answer" placeholder="Your answer" onkeypress="handleGameKeyPress(event)">
+                <div class="game-score">Score: <span id="game-score">0</span></div>
+                <button class="btn btn-primary" id="start-game-btn" onclick="beginSpeedMath()">Start Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">∑</span>
+                    <span class="logo-text">MathQuest</span>
+                    <p>Making math accessible and fun for everyone</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#topics">Topics</a>
+                    <a href="#practice">Practice</a>
+                    <a href="#progress">Progress</a>
+                    <a href="#resources">Resources</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📧</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📺</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MathQuest. Learn Math. Love Math.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
